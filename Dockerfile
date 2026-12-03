@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.4@sha256:9ba7531bd80fb0a858632727cf7a112fbfd19b17e94c4e84ced81e24ef1a0dbc
 
 # The archlinux/archlinux repo is updated daily:
-FROM archlinux/archlinux:base-devel@sha256:86a7cd6ef33a3031a8163988546b812c90bfd9c54c88988fa54dd173a3d593ef AS base
+FROM archlinux/archlinux:base-devel@sha256:57c98d373b13de23757dd5e91e935418232b9c5e8a71617d4a28209827515489 AS base
 
 COPY --chown=root:root /mirrorlist /etc/pacman.d/mirrorlist
 
